@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="MobAlpa.Metier.Categorie" Collapsed="true">
+    <Position X="2.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAAAAAAAEAAAAAAAAAAAAAAABAAAAAAAAAAA=</HashCode>
+      <FileName>MobAlpa_Metier\Categorie.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Client" Collapsed="true">
+    <Position X="5.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAACAKACAAAAAEAAAAAAAAAAAAAAAAAAkABAIQAAg=</HashCode>
+      <FileName>MobAlpa_Metier\Client.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Couleur" Collapsed="true">
+    <Position X="7.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACAAEAABAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>MobAlpa_Metier\Couleur.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Devis" Collapsed="true">
+    <Position X="2.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAEAAAAAAAEECBAAAAAAAAABAACAAAAAAAAgBAQ=</HashCode>
+      <FileName>MobAlpa_Metier\Devis.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Element" Collapsed="true">
+    <Position X="4.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAIAAAAAAIAAAEAAAAAAAAAAAACAAAAApAAAAAAAA=</HashCode>
+      <FileName>MobAlpa_Metier\Element.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Equipement" Collapsed="true">
+    <Position X="7" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAABAAAABkAAAAAoAAAAAAAAAAAAAAAAAAAKA=</HashCode>
+      <FileName>MobAlpa_Metier\Equipement.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.LigneDevis" Collapsed="true">
+    <Position X="5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEABAEUAAgAAQAAAAAAAAAAAAAIAAAAAAA=</HashCode>
+      <FileName>MobAlpa_Metier\LigneDevis.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Materiau" Collapsed="true">
+    <Position X="7.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAEAAAAAEAAAAAAAIAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>MobAlpa_Metier\Materiau.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Ouverture" Collapsed="true">
+    <Position X="1" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEBAAAAAAAAAAAAAAAAAIAAAAAAAA=</HashCode>
+      <FileName>MobAlpa_Metier\Ouverture.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Poignee" Collapsed="true">
+    <Position X="3.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABEAAAEAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>MobAlpa_Metier\Poignee.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MobAlpa.Metier.Salarie" Collapsed="true">
+    <Position X="6" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAQAAAAAABAAEAAAAAAABACAAAAgAAAgAAAAAAAA=</HashCode>
+      <FileName>MobAlpa_Metier\Salarie.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
